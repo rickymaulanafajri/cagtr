@@ -12,6 +12,10 @@ CAGTR is a spatio-temporal traffic forecasting architecture designed to learn co
 4. **Spatio-Temporal Interaction Module (STIM):** exchanges information between spatial and temporal representations through bidirectional cross-attention and adaptive gating.
 5. **Prediction Head:** aggregates temporal information and projects the learned representation to the required forecasting horizon.
 
+## Architecture
+
+![CAGTR architecture](CAGTR_Architecture.png)
+
 
 ## Datasets
 
@@ -92,7 +96,7 @@ The reported experimental configuration includes:
 | Checkpoint selection | Best validation performance |
 | Overfitting control | Early stopping |
 | Evaluation metrics | MAE, RMSE, MAPE |
-| Reported GPU | NVIDIA GeForce RTX 2050 |
+| Reported GPU | NVIDIA GeForce RTX 5090 |
 
 **Training and evaluation commands:** Replace the placeholders below with the actual entry-point scripts and arguments in the repository.
 
