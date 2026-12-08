@@ -12,27 +12,6 @@ CAGTR is a spatio-temporal traffic forecasting architecture designed to learn co
 4. **Spatio-Temporal Interaction Module (STIM):** exchanges information between spatial and temporal representations through bidirectional cross-attention and adaptive gating.
 5. **Prediction Head:** aggregates temporal information and projects the learned representation to the required forecasting horizon.
 
-## Architecture
-
-![CAGTR architecture](CAGTR_Architecture.png)
-
-## Input and Output
-
-The model takes historical multivariate traffic observations:
-
-\[
-\mathbf{X} \in \mathbb{R}^{B \times T_{\mathrm{in}} \times N \times F},
-\]
-
-where \(B\) is the batch size, \(T_{\mathrm{in}}\) is the input sequence length, \(N\) is the number of traffic sensors or graph nodes, and \(F\) is the number of input features.
-
-The model produces multi-step traffic predictions:
-
-\[
-\hat{\mathbf{Y}} \in \mathbb{R}^{B \times T_{\mathrm{out}} \times N \times F_{\mathrm{out}}}.
-\]
-
-The reported configuration uses 12 input time steps and a 12-step prediction horizon. For datasets sampled at five-minute intervals, this represents one hour of historical observations and a one-hour forecast horizon.
 
 ## Datasets
 
@@ -56,7 +35,7 @@ Lower values indicate better forecasting performance.
 
 ## Requirements
 
-The implementation is based on **Python** and **PyTorch** and uses CUDA-enabled GPU support. The reported experiments were conducted on an NVIDIA GeForce RTX 2050 GPU.
+The implementation is based on **Python** and **PyTorch** and uses CUDA-enabled GPU support. The reported experiments were conducted on an NVIDIA GeForce RTX 5090 GPU.
 
 Install the dependencies listed in the project environment file:
 
